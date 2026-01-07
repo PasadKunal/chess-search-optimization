@@ -1,0 +1,293 @@
+[Event "World Chess Championship 2018"]
+[Site "https://www.chess.com"]
+[Date "2018.11.09"]
+[Round "1"]
+[White "Caruana, Fabiano"]
+[Black "Carlsen, Magnus"]
+[Result "1/2-1/2"]
+[WhiteFideId "2020009"]
+[BlackFideId "1503014"]
+[WhiteElo "2823"]
+[BlackElo "2847"]
+[WhiteTeam "USA"]
+[BlackTeam "NOR"]
+[WhiteClock "0:11:49"]
+[BlackClock "0:14:54"]
+[Variant "Standard"]
+
+1. e4 {[%clk 1:39:47]}  c5 {[%clk 1:40:23]} 2. Nf3 {[%clk 1:40:09]}  Nc6 {[%clk 1:40:23]} 3. Bb5 {[%clk 1:40:41]}  g6 {[%clk 1:41:10]} 4. Bxc6 {[%clk 1:40:41]}  dxc6 {[%clk 1:41:10]} 5. d3 {[%clk 1:40:42]}  Bg7 {[%clk 1:41:10]} 6. h3 {[%clk 1:39:16]}  Nf6 {[%clk 1:41:10]} 7. Nc3 {[%clk 1:39:16]}  Nd7 {[%clk 1:39:58]} 8. Be3 {[%clk 1:36:40]}  e5 {[%clk 1:39:49]} 9. O-O {[%clk 1:34:15]}  b6 {[%clk 1:33:07]} 10. Nh2 {[%clk 1:17:50]}  Nf8 {[%clk 1:28:45]} 11. f4 {[%clk 1:05:31]}  exf4 {[%clk 1:29:03]} 12. Rxf4 {[%clk 1:05:37]}  Be6 {[%clk 1:25:32]} 13. Rf2 {[%clk 1:00:29]}  h6 {[%clk 1:16:32]} 14. Qd2 {[%clk 0:46:44]}  g5 {[%clk 1:08:52]} 15. Raf1 {[%clk 0:45:10]}  Qd6 {[%clk 0:56:21]} 16. Ng4 {[%clk 0:31:02]}  O-O-O {[%clk 0:54:31]} 17. Nf6 {[%clk 0:30:40]}  Nd7 {[%clk 0:54:09]} 18. Nh5 {[%clk 0:24:36]}  Be5 {[%clk 0:54:27]} 19. g4 {[%clk 0:18:31]}  f6 {[%clk 0:45:55]} 20. b3 {[%clk 0:17:16]}  Bf7 {[%clk 0:44:58]} 21. Nd1 {[%clk 0:16:41]}  Nf8 {[%clk 0:35:47]} 22. Nxf6 {[%clk 0:10:25]}  Ne6 {[%clk 0:35:12]} 23. Nh5 {[%clk 0:09:18]}  Bxh5 {[%clk 0:33:30]} 24. gxh5 {[%clk 0:09:49]}  Nf4 {[%clk 0:33:40]} 25. Bxf4 {[%clk 0:07:41]}  gxf4 {[%clk 0:31:24]} 26. Rg2 {[%clk 0:07:23]}  Rhg8 {[%clk 0:28:44]} 27. Qe2 {[%clk 0:07:07]}  Rxg2+ {[%clk 0:26:42]} 28. Qxg2 {[%clk 0:07:30]}  Qe6 {[%clk 0:24:58]} 29. Nf2 {[%clk 0:07:35]}  Rg8 {[%clk 0:24:58]} 30. Ng4 {[%clk 0:07:35]}  Qe8 {[%clk 0:24:58]} 31. Qf3 {[%clk 0:05:22]}  Qxh5 {[%clk 0:25:04]} 32. Kf2 {[%clk 0:02:26]}  Bc7 {[%clk 0:19:24]} 33. Ke2 {[%clk 0:02:11]}  Qg5 {[%clk 0:18:30]} 34. Nh2 {[%clk 0:00:28]}  h5 {[%clk 0:15:39]} 35. Rf2 {[%clk 0:00:50]}  Qg1 {[%clk 0:13:15]} 36. Nf1 {[%clk 0:00:45]}  h4 {[%clk 0:06:51]} 37. Kd2 {[%clk 0:00:00]}  Kb7 {[%clk 0:06:51]} 38. c3 {[%clk 0:01:04]}  Be5 {[%clk 0:02:04]} 39. Kc2 {[%clk 0:01:25]}  Qg7 {[%clk 0:02:04]} 40. Nh2 {[%clk 0:00:58]}  Bxc3 {[%clk 0:50:15]} 41. Qxf4 {[%clk 0:48:11]}  Bd4 {[%clk 0:46:47]} 42. Qf7+ {[%clk 0:31:22]}  Ka6 {[%clk 0:41:45]} 43. Qxg7 {[%clk 0:31:19]}  Rxg7 {[%clk 0:41:45]} 44. Re2 {[%clk 0:31:29]}  Rg3 {[%clk 0:41:01]} 45. Ng4 {[%clk 0:32:34]}  Rxh3 {[%clk 0:35:17]} 46. e5 {[%clk 0:32:59]}  Rf3 {[%clk 0:32:33]} 47. e6 {[%clk 0:32:59]}  Rf8 {[%clk 0:33:05]} 48. e7 {[%clk 0:27:59]}  Re8 {[%clk 0:33:31]} 49. Nh6 {[%clk 0:28:54]}  h3 {[%clk 0:33:51]} 50. Nf5 {[%clk 0:27:33]}  Bf6 {[%clk 0:33:59]} 51. a3 {[%clk 0:15:00]}  b5 {[%clk 0:32:46]} 52. b4 {[%clk 0:13:04]}  cxb4 {[%clk 0:33:01]} 53. axb4 {[%clk 0:13:22]}  Bxe7 {[%clk 0:32:28]} 54. Nxe7 {[%clk 0:13:11]}  h2 {[%clk 0:32:28]} 55. Rxh2 {[%clk 0:13:24]}  Rxe7 {[%clk 0:32:05]} 56. Rh6 {[%clk 0:12:02]}  Kb6 {[%clk 0:31:34]} 57. Kc3 {[%clk 0:12:28]}  Rd7 {[%clk 0:31:13]} 58. Rg6 {[%clk 0:12:36]}  Kc7 {[%clk 0:30:54]} 59. Rh6 {[%clk 0:12:36]}  Rd6 {[%clk 0:30:48]} 60. Rh8 {[%clk 0:26:39]}  Rg6 {[%clk 0:45:34]} 61. Ra8 {[%clk 0:26:01]}  Kb7 {[%clk 0:45:54]} 62. Rh8 {[%clk 0:26:18]}  Rg5 {[%clk 0:46:18]} 63. Rh7+ {[%clk 0:26:17]}  Kb6 {[%clk 0:46:40]} 64. Rh6 {[%clk 0:26:37]}  Rg1 {[%clk 0:46:58]} 65. Kc2 {[%clk 0:27:01]}  Rf1 {[%clk 0:42:56]} 66. Rg6 {[%clk 0:27:19]}  Rh1 {[%clk 0:43:22]} 67. Rf6 {[%clk 0:27:19]}  Rh8 {[%clk 0:43:06]} 68. Kc3 {[%clk 0:27:05]}  Ra8 {[%clk 0:43:27]} 69. d4 {[%clk 0:15:55]}  Rd8 {[%clk 0:44:37]} 70. Rh6 {[%clk 0:16:17]}  Rd7 {[%clk 0:45:00]} 71. Rg6 {[%clk 0:20:41]}  Kc7 {[%clk 0:45:11]} 72. Rg5 {[%clk 0:19:59]}  Rd6 {[%clk 0:45:12]} 73. Rg8 {[%clk 0:19:45]}  Rh6 {[%clk 0:44:55]} 74. Ra8 {[%clk 0:16:02]}  Rh3+ {[%clk 0:45:12]} 75. Kc2 {[%clk 0:16:33]}  Ra3 {[%clk 0:44:12]} 76. Kb2 {[%clk 0:44:12]}  Ra4 {[%clk 0:12:30]} 77. Kc3 {[%clk 0:13:12]}  a6 {[%clk 0:36:00]} 78. Rh8 {[%clk 0:09:42]}  Ra3+ {[%clk 0:33:02]} 79. Kb2 {[%clk 0:09:19]}  Rg3 {[%clk 0:33:02]} 80. Kc2 {[%clk 0:08:57]}  Rg5 {[%clk 0:29:53]} 81. Rh6 {[%clk 0:09:08]}  Rd5 {[%clk 0:28:22]} 82. Kc3 {[%clk 0:09:28]}  Rd6 {[%clk 0:28:38]} 83. Rh8 {[%clk 0:09:51]}  Rg6 {[%clk 0:29:00]} 84. Kc2 {[%clk 0:09:54]}  Kb7 {[%clk 0:29:00]} 85. Kc3 {[%clk 0:09:52]}  Rg3+ {[%clk 0:27:30]} 86. Kc2 {[%clk 0:10:17]}  Rg1 {[%clk 0:27:30]} 87. Rh5 {[%clk 0:09:14]}  Rg2+ {[%clk 0:20:15]} 88. Kc3 {[%clk 0:09:39]}  Rg3+ {[%clk 0:20:15]} 89. Kc2 {[%clk 0:10:04]}  Rg4 {[%clk 0:20:15]} 90. Kc3 {[%clk 0:10:28]}  Kb6 {[%clk 0:20:32]} 91. Rh6 {[%clk 0:10:28]}  Rg5 {[%clk 0:20:32]} 92. Rf6 {[%clk 0:07:28]}  Rh5 {[%clk 0:20:41]} 93. Rg6 {[%clk 0:07:53]}  Rh3+ {[%clk 0:20:41]} 94. Kc2 {[%clk 0:08:18]}  Rh5 {[%clk 0:20:09]} 95. Kc3 {[%clk 0:09:10]}  Rd5 {[%clk 0:20:09]} 96. Rh6 {[%clk 0:09:10]}  Kc7 {[%clk 0:20:09]} 97. Rh7+ {[%clk 0:09:28]}  Rd7 {[%clk 0:20:31]} 98. Rh5 {[%clk 0:09:14]}  Rd6 {[%clk 0:20:46]} 99. Rh8 {[%clk 0:09:38]}  Rg6 {[%clk 0:20:46]} 100. Rf8 {[%clk 0:09:42]}  Rg3+ {[%clk 0:20:45]} 101. Kc2 {[%clk 0:10:07]}  Ra3 {[%clk 0:16:51]} 102. Rf7+ {[%clk 0:09:18]}  Kd6 {[%clk 0:17:01]} 103. Ra7 {[%clk 0:09:04]}  Kd5 {[%clk 0:16:09]} 104. Kb2 {[%clk 0:09:29]}  Rd3 {[%clk 0:15:49]} 105. Rxa6 {[%clk 0:09:49]}  Rxd4 {[%clk 0:15:49]} 106. Kb3 {[%clk 0:09:49]}  Re4 {[%clk 0:16:07]} 107. Kc3 {[%clk 0:10:22]}  Rc4+ {[%clk 0:16:22]} 108. Kb3 {[%clk 0:10:22]}  Kd4 {[%clk 0:15:34]} 109. Rb6 {[%clk 0:10:19]}  Kd3 {[%clk 0:15:14]} 110. Ra6 {[%clk 0:10:29]}  Rc2 {[%clk 0:14:44]} 111. Rb6 {[%clk 0:10:27]}  Rc3+ {[%clk 0:14:04]} 112. Kb2 {[%clk 0:10:47]}  Rc4 {[%clk 0:14:24]} 113. Kb3 {[%clk 0:11:11]}  Kd4 {[%clk 0:14:44]} 114. Ra6 {[%clk 0:11:32]}  Kd5 {[%clk 0:14:54]} 115. Ra8 {[%clk 0:11:49]} 1/2-1/2
+
+
+[Event "World Chess Championship 2018"]
+[Site "https://www.chess.com"]
+[Date "2018.11.10"]
+[Round "2"]
+[White "Carlsen, Magnus"]
+[Black "Caruana, Fabiano"]
+[Result "1/2-1/2"]
+[WhiteFideId "1503014"]
+[BlackFideId "2020009"]
+[WhiteElo "2847"]
+[BlackElo "2823"]
+[WhiteTeam "NOR"]
+[BlackTeam "USA"]
+[WhiteClock "1:01:06"]
+[BlackClock "1:38:40"]
+[Variant "Standard"]
+
+1. d4 {[%clk 1:40:05]}  Nf6 {[%clk 1:41:25]} 2. Nf3 {[%clk 1:40:05]}  d5 {[%clk 1:41:25]} 3. c4 {[%clk 1:40:05]}  e6 {[%clk 1:41:25]} 4. Nc3 {[%clk 1:40:05]}  Be7 {[%clk 1:41:25]} 5. Bf4 {[%clk 1:40:17]}  O-O {[%clk 1:42:20]} 6. e3 {[%clk 1:40:17]}  c5 {[%clk 1:42:20]} 7. dxc5 {[%clk 1:40:17]}  Bxc5 {[%clk 1:42:20]} 8. Qc2 {[%clk 1:37:35]}  Nc6 {[%clk 1:42:10]} 9. a3 {[%clk 1:37:29]}  Qa5 {[%clk 1:42:28]} 10. Rd1 {[%clk 1:37:45]}  Rd8 {[%clk 1:42:23]} 11. Be2 {[%clk 1:21:17]}  Ne4 {[%clk 1:42:07]} 12. O-O {[%clk 1:09:48]}  Nxc3 {[%clk 1:42:28]} 13. bxc3 {[%clk 1:10:16]}  h6 {[%clk 1:42:11]} 14. a4 {[%clk 1:04:40]}  Ne7 {[%clk 1:42:11]} 15. Ne5 {[%clk 0:56:04]}  Bd6 {[%clk 1:34:49]} 16. cxd5 {[%clk 0:41:05]}  Nxd5 {[%clk 1:35:03]} 17. Bf3 {[%clk 0:39:36]}  Nxf4 {[%clk 1:24:09]} 18. exf4 {[%clk 0:39:59]}  Bxe5 {[%clk 1:24:17]} 19. Rxd8+ {[%clk 0:31:34]}  Qxd8 {[%clk 1:24:41]} 20. fxe5 {[%clk 0:31:57]}  Qc7 {[%clk 1:24:41]} 21. Rb1 {[%clk 0:27:24]}  Rb8 {[%clk 1:14:29]} 22. Qd3 {[%clk 0:27:24]}  Bd7 {[%clk 1:14:29]} 23. a5 {[%clk 0:25:31]}  Bc6 {[%clk 1:11:37]} 24. Qd6 {[%clk 0:22:21]}  Qxd6 {[%clk 0:57:44]} 25. exd6 {[%clk 0:22:42]}  Bxf3 {[%clk 0:47:37]} 26. gxf3 {[%clk 0:23:09]}  Kf8 {[%clk 0:47:52]} 27. c4 {[%clk 0:16:19]}  Ke8 {[%clk 0:47:42]} 28. a6 {[%clk 0:16:43]}  b6 {[%clk 0:47:58]} 29. c5 {[%clk 0:17:03]}  Kd7 {[%clk 0:47:58]} 30. cxb6 {[%clk 0:18:07]}  axb6 {[%clk 0:49:10]} 31. a7 {[%clk 0:18:07]}  Ra8 {[%clk 0:49:10]} 32. Rxb6 {[%clk 0:18:07]}  Rxa7 {[%clk 0:49:10]} 33. Kg2 {[%clk 0:18:24]}  e5 {[%clk 0:49:10]} 34. Rb4 {[%clk 0:18:30]}  f5 {[%clk 0:49:16]} 35. Rb6 {[%clk 0:15:27]}  Ke6 {[%clk 0:48:16]} 36. d7+ {[%clk 0:15:24]}  Kxd7 {[%clk 0:48:32]} 37. Rb5 {[%clk 0:12:55]}  Ke6 {[%clk 0:48:32]} 38. Rb6+ {[%clk 0:13:19]}  Kf7 {[%clk 0:49:19]} 39. Rb5 {[%clk 1:04:14]}  Kf6 {[%clk 1:38:59]} 40. Rb6+ {[%clk 1:04:14]}  Kg5 {[%clk 1:38:59]} 41. Rb5 {[%clk 1:04:14]}  Kf4 {[%clk 1:38:59]} 42. Rb4+ {[%clk 1:04:35]}  e4 {[%clk 1:38:06]} 43. fxe4 {[%clk 1:04:22]}  fxe4 {[%clk 1:38:30]} 44. h3 {[%clk 1:04:22]}  Ra5 {[%clk 1:38:30]} 45. Rb7 {[%clk 1:03:38]}  Rg5+ {[%clk 1:38:40]} 46. Kf1 {[%clk 1:04:05]}  Rg6 {[%clk 1:38:40]} 47. Rb4 {[%clk 1:00:28]}  Rg5 {[%clk 1:38:30]} 48. Rb7 {[%clk 1:01:06]}  Rg6 {[%clk 1:38:40]} 49. Rb4 {[%clk 1:01:06]} 1/2-1/2
+
+
+[Event "World Chess Championship 2018"]
+[Site "https://www.chess.com"]
+[Date "2018.11.12"]
+[Round "3"]
+[White "Caruana, Fabiano"]
+[Black "Carlsen, Magnus"]
+[Result "1/2-1/2"]
+[WhiteFideId "2020009"]
+[BlackFideId "1503014"]
+[WhiteElo "2823"]
+[BlackElo "2847"]
+[WhiteTeam "USA"]
+[BlackTeam "NOR"]
+[WhiteClock "0:45:36"]
+[BlackClock "0:53:03"]
+[Variant "Standard"]
+
+1. e4 {[%clk 1:40:28]}  c5 {[%clk 1:40:48]} 2. Nf3 {[%clk 1:41:41]}  Nc6 {[%clk 1:41:15]} 3. Bb5 {[%clk 1:41:41]}  g6 {[%clk 1:41:08]} 4. Bxc6 {[%clk 1:42:00]}  dxc6 {[%clk 1:41:26]} 5. d3 {[%clk 1:42:11]}  Bg7 {[%clk 1:41:38]} 6. O-O {[%clk 1:42:30]}  Qc7 {[%clk 1:40:22]} 7. Re1 {[%clk 1:38:26]}  e5 {[%clk 1:39:01]} 8. a3 {[%clk 1:36:53]}  Nf6 {[%clk 1:33:52]} 9. b4 {[%clk 1:35:35]}  O-O {[%clk 1:33:47]} 10. Nbd2 {[%clk 1:24:33]}  Bg4 {[%clk 1:23:46]} 11. h3 {[%clk 1:16:32]}  Bxf3 {[%clk 1:23:35]} 12. Nxf3 {[%clk 1:16:06]}  cxb4 {[%clk 1:20:53]} 13. axb4 {[%clk 1:16:10]}  a5 {[%clk 1:20:53]} 14. bxa5 {[%clk 1:05:42]}  Rxa5 {[%clk 1:21:32]} 15. Bd2 {[%clk 1:04:52]}  Raa8 {[%clk 1:19:20]} 16. Qb1 {[%clk 1:04:52]}  Nd7 {[%clk 1:19:31]} 17. Qb4 {[%clk 0:56:59]}  Rfe8 {[%clk 1:13:16]} 18. Bc3 {[%clk 0:56:59]}  b5 {[%clk 1:07:30]} 19. Rxa8 {[%clk 0:43:19]}  Rxa8 {[%clk 1:07:58]} 20. Ra1 {[%clk 0:43:42]}  Rxa1+ {[%clk 1:07:53]} 21. Bxa1 {[%clk 0:44:08]}  Qa7 {[%clk 1:07:53]} 22. Bc3 {[%clk 0:41:50]}  Qa2 {[%clk 0:51:41]} 23. Qb2 {[%clk 0:33:40]}  Qxb2 {[%clk 0:43:01]} 24. Bxb2 {[%clk 0:34:05]}  f6 {[%clk 0:43:24]} 25. Kf1 {[%clk 0:33:50]}  Kf7 {[%clk 0:43:39]} 26. Ke2 {[%clk 0:33:50]}  Nc5 {[%clk 0:43:32]} 27. Bc3 {[%clk 0:33:50]}  Ne6 {[%clk 0:42:49]} 28. g3 {[%clk 0:31:10]}  Bf8 {[%clk 0:42:49]} 29. Nd2 {[%clk 0:25:26]}  Ng5 {[%clk 0:41:47]} 30. h4 {[%clk 0:21:50]}  Ne6 {[%clk 0:42:15]} 31. Nb3 {[%clk 0:21:57]}  h5 {[%clk 0:42:15]} 32. Bd2 {[%clk 0:14:35]}  Bd6 {[%clk 0:34:20]} 33. c3 {[%clk 0:14:24]}  c5 {[%clk 0:31:52]} 34. Be3 {[%clk 0:12:10]}  Ke7 {[%clk 0:31:26]} 35. Kd1 {[%clk 0:11:04]}  Kd7 {[%clk 0:31:26]} 36. Kc2 {[%clk 0:11:04]}  f5 {[%clk 0:30:22]} 37. Kd1 {[%clk 0:04:58]}  fxe4 {[%clk 0:27:48]} 38. dxe4 {[%clk 0:05:30]}  c4 {[%clk 0:27:48]} 39. Nd2 {[%clk 0:05:30]}  Nc5 {[%clk 0:27:48]} 40. Bxc5 {[%clk 0:05:30]}  Bxc5 {[%clk 1:15:46]} 41. Ke2 {[%clk 0:54:08]}  Kc6 {[%clk 1:04:44]} 42. Nf1 {[%clk 0:44:32]}  b4 {[%clk 0:51:40]} 43. cxb4 {[%clk 0:44:56]}  Bxb4 {[%clk 0:52:05]} 44. Ne3 {[%clk 0:45:07]}  Kc5 {[%clk 0:51:43]} 45. f4 {[%clk 0:44:51]}  exf4 {[%clk 0:52:04]} 46. gxf4 {[%clk 0:45:16]}  Ba5 {[%clk 0:52:16]} 47. f5 {[%clk 0:45:36]}  gxf5 {[%clk 0:53:03]} 48. Nxc4 {[%clk 0:45:36]}  Kxc4 {[%clk 0:53:03]} 49. exf5 {[%clk 0:45:36]} 1/2-1/2
+
+
+[Event "World Chess Championship 2018"]
+[Site "https://www.chess.com"]
+[Date "2018.11.13"]
+[Round "4"]
+[White "Carlsen, Magnus"]
+[Black "Caruana, Fabiano"]
+[Result "1/2-1/2"]
+[WhiteFideId "1503014"]
+[BlackFideId "2020009"]
+[WhiteElo "2847"]
+[BlackElo "2823"]
+[WhiteTeam "NOR"]
+[BlackTeam "USA"]
+[WhiteClock "0:40:04"]
+[BlackClock "0:38:43"]
+[Variant "Standard"]
+
+1. c4 {[%clk 1:41:16]}  e5 {[%clk 1:40:52]} 2. Nc3 {[%clk 1:41:16]}  Nf6 {[%clk 1:41:38]} 3. Nf3 {[%clk 1:41:38]}  Nc6 {[%clk 1:41:38]} 4. g3 {[%clk 1:41:57]}  d5 {[%clk 1:41:49]} 5. cxd5 {[%clk 1:42:19]}  Nxd5 {[%clk 1:42:15]} 6. Bg2 {[%clk 1:42:19]}  Bc5 {[%clk 1:42:36]} 7. O-O {[%clk 1:41:36]}  O-O {[%clk 1:42:59]} 8. d3 {[%clk 1:41:46]}  Re8 {[%clk 1:43:19]} 9. Bd2 {[%clk 1:38:20]}  Nxc3 {[%clk 1:43:42]} 10. Bxc3 {[%clk 1:37:53]}  Nd4 {[%clk 1:44:05]} 11. b4 {[%clk 1:33:08]}  Bd6 {[%clk 1:44:22]} 12. Rb1 {[%clk 1:28:23]}  Nxf3+ {[%clk 1:39:25]} 13. Bxf3 {[%clk 1:28:45]}  a6 {[%clk 1:35:29]} 14. a4 {[%clk 1:23:37]}  c6 {[%clk 1:35:29]} 15. Re1 {[%clk 1:05:18]}  Bd7 {[%clk 1:28:00]} 16. e3 {[%clk 1:03:31]}  Qf6 {[%clk 1:22:02]} 17. Be4 {[%clk 1:01:49]}  Bf5 {[%clk 1:14:29]} 18. Qf3 {[%clk 1:01:49]}  Bxe4 {[%clk 1:13:13]} 19. Qxf6 {[%clk 0:55:04]}  gxf6 {[%clk 1:13:37]} 20. dxe4 {[%clk 0:55:29]}  b5 {[%clk 1:09:49]} 21. Red1 {[%clk 0:55:14]}  Bf8 {[%clk 0:59:07]} 22. axb5 {[%clk 0:50:33]}  axb5 {[%clk 0:58:25]} 23. Kg2 {[%clk 0:50:27]}  Red8 {[%clk 0:56:58]} 24. Rdc1 {[%clk 0:50:30]}  Kg7 {[%clk 0:56:58]} 25. Be1 {[%clk 0:49:09]}  Rdc8 {[%clk 0:53:35]} 26. Rc2 {[%clk 0:49:05]}  Ra4 {[%clk 0:52:48]} 27. Kf3 {[%clk 0:47:33]}  h5 {[%clk 0:44:31]} 28. Ke2 {[%clk 0:45:27]}  Kg6 {[%clk 0:44:31]} 29. h3 {[%clk 0:45:37]}  f5 {[%clk 0:40:24]} 30. exf5+ {[%clk 0:45:46]}  Kxf5 {[%clk 0:40:50]} 31. f3 {[%clk 0:45:46]}  Be7 {[%clk 0:39:04]} 32. e4+ {[%clk 0:45:01]}  Ke6 {[%clk 0:39:04]} 33. Bd2 {[%clk 0:44:15]}  Bd6 {[%clk 0:38:43]} 34. Rbc1 {[%clk 0:40:04]} 1/2-1/2
+
+
+[Event "World Chess Championship 2018"]
+[Site "https://www.chess.com"]
+[Date "2018.11.15"]
+[Round "5"]
+[White "Caruana, Fabiano"]
+[Black "Carlsen, Magnus"]
+[Result "1/2-1/2"]
+[WhiteFideId "2020009"]
+[BlackFideId "1503014"]
+[WhiteElo "2823"]
+[BlackElo "2847"]
+[WhiteTeam "USA"]
+[BlackTeam "NOR"]
+[WhiteClock "0:18:17"]
+[BlackClock "0:26:25"]
+[Variant "Standard"]
+
+1. e4 {[%clk 1:41:19]}  c5 {[%clk 1:40:55]} 2. Nf3 {[%clk 1:41:19]}  Nc6 {[%clk 1:41:18]} 3. Bb5 {[%clk 1:41:40]}  g6 {[%clk 1:41:40]} 4. O-O {[%clk 1:41:56]}  Bg7 {[%clk 1:41:40]} 5. Re1 {[%clk 1:42:14]}  e5 {[%clk 1:41:44]} 6. b4 {[%clk 1:42:33]}  Nxb4 {[%clk 1:41:44]} 7. Bb2 {[%clk 1:42:35]}  a6 {[%clk 1:32:39]} 8. a3 {[%clk 1:42:15]}  axb5 {[%clk 1:27:57]} 9. axb4 {[%clk 1:42:23]}  Rxa1 {[%clk 1:27:57]} 10. Bxa1 {[%clk 1:42:48]}  d6 {[%clk 1:26:31]} 11. bxc5 {[%clk 1:42:16]}  Ne7 {[%clk 1:25:56]} 12. Qe2 {[%clk 1:41:41]}  b4 {[%clk 1:24:06]} 13. Qc4 {[%clk 1:41:27]}  Qa5 {[%clk 1:24:06]} 14. cxd6 {[%clk 1:37:15]}  Be6 {[%clk 1:17:34]} 15. Qc7 {[%clk 1:31:56]}  Qxc7 {[%clk 1:16:08]} 16. dxc7 {[%clk 1:32:22]}  Nc6 {[%clk 1:15:40]} 17. c3 {[%clk 1:28:09]}  Kd7 {[%clk 1:10:20]} 18. cxb4 {[%clk 1:23:53]}  Ra8 {[%clk 1:09:58]} 19. Bc3 {[%clk 0:52:33]}  Kxc7 {[%clk 1:09:43]} 20. d3 {[%clk 0:52:37]}  Kb6 {[%clk 0:48:17]} 21. Bd2 {[%clk 0:42:29]}  Rd8 {[%clk 0:37:29]} 22. Be3+ {[%clk 0:30:21]}  Kb5 {[%clk 0:37:29]} 23. Nc3+ {[%clk 0:29:56]}  Kxb4 {[%clk 0:30:59]} 24. Nd5+ {[%clk 0:30:06]}  Bxd5 {[%clk 0:31:22]} 25. exd5 {[%clk 0:30:33]}  Rxd5 {[%clk 0:31:37]} 26. Rb1+ {[%clk 0:30:46]}  Kc3 {[%clk 0:30:14]} 27. Rxb7 {[%clk 0:29:06]}  Nd8 {[%clk 0:30:34]} 28. Rc7+ {[%clk 0:22:35]}  Kxd3 {[%clk 0:30:26]} 29. Kf1 {[%clk 0:21:36]}  h5 {[%clk 0:30:26]} 30. h3 {[%clk 0:18:29]}  Ke4 {[%clk 0:25:28]} 31. Ng5+ {[%clk 0:18:37]}  Kf5 {[%clk 0:25:49]} 32. Nxf7 {[%clk 0:18:17]}  Nxf7 {[%clk 0:26:25]} 33. Rxf7+ {[%clk 0:18:17]}  Bf6 {[%clk 0:26:25]} 1/2-1/2
+
+
+[Event "World Chess Championship 2018"]
+[Site "https://www.chess.com"]
+[Date "2018.11.16"]
+[Round "6"]
+[White "Carlsen, Magnus"]
+[Black "Caruana, Fabiano"]
+[Result "1/2-1/2"]
+[WhiteFideId "1503014"]
+[BlackFideId "2020009"]
+[WhiteElo "2847"]
+[BlackElo "2823"]
+[WhiteTeam "NOR"]
+[BlackTeam "USA"]
+[WhiteClock "0:11:17"]
+[BlackClock "0:12:16"]
+[Variant "Standard"]
+
+1. e4 {[%clk 1:41:22]}  e5 {[%clk 1:40:55]} 2. Nf3 {[%clk 1:41:22]}  Nf6 {[%clk 1:41:21]} 3. Nxe5 {[%clk 1:40:42]}  d6 {[%clk 1:41:43]} 4. Nd3 {[%clk 1:41:05]}  Nxe4 {[%clk 1:41:43]} 5. Qe2 {[%clk 1:41:23]}  Qe7 {[%clk 1:42:07]} 6. Nf4 {[%clk 1:41:23]}  Nc6 {[%clk 1:42:07]} 7. Nd5 {[%clk 1:39:34]}  Nd4 {[%clk 1:39:48]} 8. Nxe7 {[%clk 1:39:34]}  Nxe2 {[%clk 1:40:14]} 9. Nd5 {[%clk 1:39:38]}  Nd4 {[%clk 1:40:20]} 10. Na3 {[%clk 1:39:58]}  Ne6 {[%clk 1:33:46]} 11. f3 {[%clk 1:40:00]}  N4c5 {[%clk 1:32:35]} 12. d4 {[%clk 1:40:19]}  Nd7 {[%clk 1:32:35]} 13. c3 {[%clk 1:40:25]}  c6 {[%clk 1:29:06]} 14. Nf4 {[%clk 1:40:45]}  Nb6 {[%clk 1:20:10]} 15. Bd3 {[%clk 1:24:55]}  d5 {[%clk 1:16:34]} 16. Nc2 {[%clk 1:24:36]}  Bd6 {[%clk 1:16:49]} 17. Nxe6 {[%clk 1:24:31]}  Bxe6 {[%clk 1:17:10]} 18. Kf2 {[%clk 1:19:56]}  h5 {[%clk 1:17:10]} 19. h4 {[%clk 1:19:56]}  Nc8 {[%clk 1:02:26]} 20. Ne3 {[%clk 1:14:00]}  Ne7 {[%clk 0:54:53]} 21. g3 {[%clk 1:14:08]}  c5 {[%clk 0:54:53]} 22. Bc2 {[%clk 1:11:16]}  O-O {[%clk 0:39:34]} 23. Rd1 {[%clk 1:08:09]}  Rfd8 {[%clk 0:39:47]} 24. Ng2 {[%clk 1:05:13]}  cxd4 {[%clk 0:36:49]} 25. cxd4 {[%clk 1:04:44]}  Rac8 {[%clk 0:37:12]} 26. Bb3 {[%clk 1:03:23]}  Nc6 {[%clk 0:36:19]} 27. Bf4 {[%clk 0:53:28]}  Na5 {[%clk 0:36:19]} 28. Rdc1 {[%clk 0:46:20]}  Bb4 {[%clk 0:31:57]} 29. Bd1 {[%clk 0:40:34]}  Nc4 {[%clk 0:31:04]} 30. b3 {[%clk 0:39:00]}  Na3 {[%clk 0:24:36]} 31. Rxc8 {[%clk 0:37:47]}  Rxc8 {[%clk 0:24:59]} 32. Rc1 {[%clk 0:36:12]}  Nb5 {[%clk 0:21:42]} 33. Rxc8+ {[%clk 0:36:29]}  Bxc8 {[%clk 0:22:09]} 34. Ne3 {[%clk 0:31:16]}  Nc3 {[%clk 0:17:09]} 35. Bc2 {[%clk 0:29:02]}  Ba3 {[%clk 0:17:25]} 36. Bb8 {[%clk 0:14:47]}  a6 {[%clk 0:16:14]} 37. f4 {[%clk 0:11:57]}  Bd7 {[%clk 0:16:14]} 38. f5 {[%clk 0:11:57]}  Bc6 {[%clk 0:12:50]} 39. Bd1 {[%clk 0:08:53]}  Bb2 {[%clk 0:12:50]} 40. Bxh5 {[%clk 0:57:43]}  Ne4+ {[%clk 0:05:36]} 41. Kg2 {[%clk 0:56:07]}  Bxd4 {[%clk 0:50:15]} 42. Bf4 {[%clk 0:56:07]}  Bc5 {[%clk 0:42:26]} 43. Bf3 {[%clk 0:35:11]}  Nd2 {[%clk 0:42:26]} 44. Bxd5 {[%clk 0:35:54]}  Bxe3 {[%clk 0:36:57]} 45. Bxc6 {[%clk 0:35:54]}  Bxf4 {[%clk 0:36:57]} 46. Bxb7 {[%clk 0:36:12]}  Bd6 {[%clk 0:37:13]} 47. Bxa6 {[%clk 0:36:32]}  Ne4 {[%clk 0:37:13]} 48. g4 {[%clk 0:36:32]}  Ba3 {[%clk 0:37:30]} 49. Bc4 {[%clk 0:30:05]}  Kf8 {[%clk 0:36:46]} 50. g5 {[%clk 0:29:35]}  Nc3 {[%clk 0:36:47]} 51. b4 {[%clk 0:26:26]}  Bxb4 {[%clk 0:37:08]} 52. Kf3 {[%clk 0:26:26]}  Na4 {[%clk 0:37:08]} 53. Bb5 {[%clk 0:22:45]}  Nc5 {[%clk 0:25:02]} 54. a4 {[%clk 0:22:30]}  f6 {[%clk 0:25:02]} 55. Kg4 {[%clk 0:21:43]}  Ne4 {[%clk 0:18:00]} 56. Kh5 {[%clk 0:20:01]}  Be1 {[%clk 0:17:10]} 57. Bd3 {[%clk 0:13:07]}  Nd6 {[%clk 0:17:10]} 58. a5 {[%clk 0:10:06]}  Bxa5 {[%clk 0:13:07]} 59. gxf6 {[%clk 0:10:28]}  gxf6 {[%clk 0:13:34]} 60. Kg6 {[%clk 0:10:28]}  Bd8 {[%clk 0:13:34]} 61. Kh7 {[%clk 0:24:11]}  Nf7 {[%clk 0:24:06]} 62. Bc4 {[%clk 0:24:11]}  Ne5 {[%clk 0:24:06]} 63. Bd5 {[%clk 0:20:49]}  Ba5 {[%clk 0:18:46]} 64. h5 {[%clk 0:20:15]}  Bd2 {[%clk 0:16:22]} 65. Ba2 {[%clk 0:19:54]}  Nf3 {[%clk 0:16:22]} 66. Bd5 {[%clk 0:18:17]}  Nd4 {[%clk 0:15:47]} 67. Kg6 {[%clk 0:16:16]}  Bg5 {[%clk 0:15:47]} 68. Bc4 {[%clk 0:16:00]}  Nf3 {[%clk 0:16:03]} 69. Kh7 {[%clk 0:16:24]}  Ne5 {[%clk 0:15:11]} 70. Bb3 {[%clk 0:15:18]}  Ng4 {[%clk 0:13:39]} 71. Bc4 {[%clk 0:14:23]}  Ne3 {[%clk 0:13:43]} 72. Bd3 {[%clk 0:14:27]}  Ng4 {[%clk 0:13:15]} 73. Bc4 {[%clk 0:14:46]}  Nh6 {[%clk 0:13:40]} 74. Kg6 {[%clk 0:14:15]}  Ke7 {[%clk 0:13:54]} 75. Bb3 {[%clk 0:13:02]}  Kd6 {[%clk 0:14:17]} 76. Bc2 {[%clk 0:12:43]}  Ke5 {[%clk 0:14:40]} 77. Bd3 {[%clk 0:13:02]}  Kf4 {[%clk 0:15:01]} 78. Bc2 {[%clk 0:13:18]}  Ng4 {[%clk 0:15:01]} 79. Bb3 {[%clk 0:11:17]}  Ne3 {[%clk 0:14:34]} 80. h6 {[%clk 0:11:17]}  Bxh6 {[%clk 0:12:16]} 1/2-1/2
+
+
+[Event "World Chess Championship 2018"]
+[Site "https://www.chess.com"]
+[Date "2018.11.18"]
+[Round "7"]
+[White "Carlsen, Magnus"]
+[Black "Caruana, Fabiano"]
+[Result "1/2-1/2"]
+[WhiteFideId "1503014"]
+[BlackFideId "2020009"]
+[WhiteElo "2847"]
+[BlackElo "2823"]
+[WhiteTeam "NOR"]
+[BlackTeam "USA"]
+[WhiteClock "1:04:15"]
+[BlackClock "0:08:54"]
+[Variant "Standard"]
+
+1. d4 {[%clk 1:40:59]}  Nf6 {[%clk 1:40:53]} 2. Nf3 {[%clk 1:40:59]}  d5 {[%clk 1:41:13]} 3. c4 {[%clk 1:41:42]}  e6 {[%clk 1:41:38]} 4. Nc3 {[%clk 1:41:29]}  Be7 {[%clk 1:41:59]} 5. Bf4 {[%clk 1:41:29]}  O-O {[%clk 1:41:59]} 6. e3 {[%clk 1:41:50]}  c5 {[%clk 1:42:25]} 7. dxc5 {[%clk 1:42:11]}  Bxc5 {[%clk 1:42:49]} 8. Qc2 {[%clk 1:42:02]}  Nc6 {[%clk 1:42:59]} 9. a3 {[%clk 1:42:21]}  Qa5 {[%clk 1:43:18]} 10. Nd2 {[%clk 1:41:52]}  Qd8 {[%clk 1:42:25]} 11. Nb3 {[%clk 1:33:00]}  Bb6 {[%clk 1:42:25]} 12. Be2 {[%clk 1:19:57]}  Qe7 {[%clk 1:26:16]} 13. Bg5 {[%clk 1:07:46]}  dxc4 {[%clk 0:57:27]} 14. Nd2 {[%clk 0:54:19]}  Ne5 {[%clk 0:57:27]} 15. O-O {[%clk 0:54:19]}  Bd7 {[%clk 0:44:10]} 16. Bf4 {[%clk 0:50:58]}  Ng6 {[%clk 0:44:10]} 17. Bg3 {[%clk 0:51:23]}  Bc6 {[%clk 0:41:40]} 18. Nxc4 {[%clk 0:51:25]}  Bc7 {[%clk 0:41:20]} 19. Rfd1 {[%clk 0:51:25]}  Rfd8 {[%clk 0:41:09]} 20. Rxd8+ {[%clk 0:47:03]}  Rxd8 {[%clk 0:41:31]} 21. Rd1 {[%clk 0:47:24]}  Rxd1+ {[%clk 0:35:35]} 22. Qxd1 {[%clk 0:47:47]}  Nd5 {[%clk 0:35:42]} 23. Qd4 {[%clk 0:42:56]}  Nxc3 {[%clk 0:34:38]} 24. Qxc3 {[%clk 0:43:24]}  Bxg3 {[%clk 0:32:31]} 25. hxg3 {[%clk 0:43:52]}  Qd7 {[%clk 0:32:31]} 26. Bd3 {[%clk 0:37:40]}  b6 {[%clk 0:32:31]} 27. f3 {[%clk 0:36:45]}  Bb7 {[%clk 0:27:45]} 28. Bxg6 {[%clk 0:36:52]}  hxg6 {[%clk 0:26:55]} 29. e4 {[%clk 0:36:53]}  Qc7 {[%clk 0:26:55]} 30. e5 {[%clk 0:35:32]}  Qc5+ {[%clk 0:13:55]} 31. Kh2 {[%clk 0:35:40]}  Ba6 {[%clk 0:13:55]} 32. Nd6 {[%clk 0:35:31]}  Qxc3 {[%clk 0:08:01]} 33. bxc3 {[%clk 0:35:55]}  f6 {[%clk 0:08:01]} 34. f4 {[%clk 0:35:55]}  Kf8 {[%clk 0:08:13]} 35. Kg1 {[%clk 0:22:50]}  Ke7 {[%clk 0:08:37]} 36. Kf2 {[%clk 0:22:50]}  Kd7 {[%clk 0:07:50]} 37. Ke3 {[%clk 0:15:55]}  Bf1 {[%clk 0:08:04]} 38. Kf2 {[%clk 0:15:55]}  Ba6 {[%clk 0:08:29]} 39. Ke3 {[%clk 0:14:05]}  Bf1 {[%clk 0:08:54]} 40. Kf2 {[%clk 1:04:15]} 1/2-1/2
+
+
+[Event "World Chess Championship 2018"]
+[Site "https://www.chess.com"]
+[Date "2018.11.19"]
+[Round "8"]
+[White "Caruana, Fabiano"]
+[Black "Carlsen, Magnus"]
+[Result "1/2-1/2"]
+[WhiteFideId "2020009"]
+[BlackFideId "1503014"]
+[WhiteElo "2823"]
+[BlackElo "2847"]
+[WhiteTeam "USA"]
+[BlackTeam "NOR"]
+[WhiteClock "0:06:43"]
+[BlackClock "0:09:56"]
+[Variant "Standard"]
+
+1. e4 {[%clk 1:40:30]}  c5 {[%clk 1:40:50]} 2. Nf3 {[%clk 1:41:47]}  Nc6 {[%clk 1:41:13]} 3. d4 {[%clk 1:41:47]}  cxd4 {[%clk 1:41:30]} 4. Nxd4 {[%clk 1:42:10]}  Nf6 {[%clk 1:41:28]} 5. Nc3 {[%clk 1:42:30]}  e5 {[%clk 1:41:44]} 6. Ndb5 {[%clk 1:42:52]}  d6 {[%clk 1:42:02]} 7. Nd5 {[%clk 1:43:10]}  Nxd5 {[%clk 1:42:23]} 8. exd5 {[%clk 1:43:34]}  Nb8 {[%clk 1:42:06]} 9. a4 {[%clk 1:43:49]}  Be7 {[%clk 1:40:56]} 10. Be2 {[%clk 1:43:36]}  O-O {[%clk 1:40:56]} 11. O-O {[%clk 1:43:53]}  Nd7 {[%clk 1:38:47]} 12. Bd2 {[%clk 1:43:51]}  f5 {[%clk 1:38:47]} 13. a5 {[%clk 1:43:42]}  a6 {[%clk 1:30:18]} 14. Na3 {[%clk 1:43:49]}  e4 {[%clk 1:19:17]} 15. Nc4 {[%clk 1:41:40]}  Ne5 {[%clk 1:18:54]} 16. Nb6 {[%clk 1:40:39]}  Rb8 {[%clk 1:18:29]} 17. f4 {[%clk 1:40:20]}  exf3 {[%clk 1:16:26]} 18. Bxf3 {[%clk 1:40:44]}  g5 {[%clk 1:16:26]} 19. c4 {[%clk 1:37:31]}  f4 {[%clk 0:54:23]} 20. Bc3 {[%clk 1:27:50]}  Bf5 {[%clk 0:34:00]} 21. c5 {[%clk 0:54:40]}  Nxf3+ {[%clk 0:33:58]} 22. Qxf3 {[%clk 0:55:04]}  dxc5 {[%clk 0:34:08]} 23. Rad1 {[%clk 0:53:02]}  Bd6 {[%clk 0:31:42]} 24. h3 {[%clk 0:47:19]}  Qe8 {[%clk 0:31:42]} 25. Nc4 {[%clk 0:35:18]}  Qg6 {[%clk 0:30:46]} 26. Nxd6 {[%clk 0:35:22]}  Qxd6 {[%clk 0:31:10]} 27. h4 {[%clk 0:34:56]}  gxh4 {[%clk 0:21:34]} 28. Qxf4 {[%clk 0:31:23]}  Qxf4 {[%clk 0:22:05]} 29. Rxf4 {[%clk 0:31:23]}  h5 {[%clk 0:22:05]} 30. Re1 {[%clk 0:22:17]}  Bg4 {[%clk 0:22:11]} 31. Rf6 {[%clk 0:22:07]}  Rxf6 {[%clk 0:21:43]} 32. Bxf6 {[%clk 0:22:31]}  Kf7 {[%clk 0:11:54]} 33. Bxh4 {[%clk 0:22:08]}  Re8 {[%clk 0:11:54]} 34. Rf1+ {[%clk 0:22:08]}  Kg8 {[%clk 0:11:08]} 35. Rf6 {[%clk 0:15:04]}  Re2 {[%clk 0:09:45]} 36. Rg6+ {[%clk 0:14:33]}  Kf8 {[%clk 0:09:39]} 37. d6 {[%clk 0:14:33]}  Rd2 {[%clk 0:09:56]} 38. Rg5 {[%clk 0:06:43]} 1/2-1/2
+
+
+[Event "World Chess Championship 2018"]
+[Site "https://www.chess.com"]
+[Date "2018.11.21"]
+[Round "9"]
+[White "Carlsen, Magnus"]
+[Black "Caruana, Fabiano"]
+[Result "1/2-1/2"]
+[WhiteFideId "1503014"]
+[BlackFideId "2020009"]
+[WhiteElo "2847"]
+[BlackElo "2823"]
+[WhiteTeam "NOR"]
+[BlackTeam "USA"]
+[WhiteClock "1:38:04"]
+[BlackClock "0:51:17"]
+[Variant "Standard"]
+
+1. c4 {[%clk 1:40:59]}  e5 {[%clk 1:40:50]} 2. Nc3 {[%clk 1:41:19]}  Nf6 {[%clk 1:41:39]} 3. Nf3 {[%clk 1:41:44]}  Nc6 {[%clk 1:41:39]} 4. g3 {[%clk 1:42:05]}  d5 {[%clk 1:41:58]} 5. cxd5 {[%clk 1:42:29]}  Nxd5 {[%clk 1:42:23]} 6. Bg2 {[%clk 1:42:43]}  Bc5 {[%clk 1:42:31]} 7. O-O {[%clk 1:42:56]}  O-O {[%clk 1:42:53]} 8. d3 {[%clk 1:43:20]}  Re8 {[%clk 1:43:03]} 9. Bg5 {[%clk 1:43:42]}  Nxc3 {[%clk 1:42:19]} 10. bxc3 {[%clk 1:43:42]}  f6 {[%clk 1:42:22]} 11. Bc1 {[%clk 1:44:25]}  Be6 {[%clk 1:40:41]} 12. Bb2 {[%clk 1:43:43]}  Bb6 {[%clk 1:40:41]} 13. d4 {[%clk 1:43:59]}  Bd5 {[%clk 1:31:52]} 14. Qc2 {[%clk 1:43:17]}  exd4 {[%clk 1:03:43]} 15. cxd4 {[%clk 1:43:19]}  Be4 {[%clk 1:03:43]} 16. Qb3+ {[%clk 1:43:31]}  Bd5 {[%clk 1:03:44]} 17. Qd1 {[%clk 1:43:48]}  Bxf3 {[%clk 0:49:51]} 18. Qb3+ {[%clk 1:32:32]}  Kh8 {[%clk 0:50:16]} 19. Bxf3 {[%clk 1:32:32]}  Nxd4 {[%clk 0:50:16]} 20. Bxd4 {[%clk 1:32:32]}  Qxd4 {[%clk 0:50:22]} 21. e3 {[%clk 1:31:18]}  Qe5 {[%clk 0:50:22]} 22. Bxb7 {[%clk 1:31:31]}  Rad8 {[%clk 0:45:00]} 23. Rad1 {[%clk 1:30:09]}  Qe7 {[%clk 0:35:02]} 24. h4 {[%clk 1:30:09]}  g6 {[%clk 0:35:02]} 25. h5 {[%clk 1:21:49]}  gxh5 {[%clk 0:32:02]} 26. Qc4 {[%clk 1:19:40]}  f5 {[%clk 0:27:57]} 27. Bf3 {[%clk 1:09:58]}  h4 {[%clk 0:25:54]} 28. Rxd8 {[%clk 0:55:50]}  Rxd8 {[%clk 0:26:11]} 29. gxh4 {[%clk 0:53:56]}  Rg8+ {[%clk 0:16:59]} 30. Kh1 {[%clk 0:53:22]}  Qf6 {[%clk 0:17:03]} 31. Qf4 {[%clk 0:49:21]}  Bc5 {[%clk 0:16:03]} 32. Rg1 {[%clk 0:49:37]}  Rxg1+ {[%clk 0:16:09]} 33. Kxg1 {[%clk 0:50:05]}  Bd6 {[%clk 0:16:09]} 34. Qa4 {[%clk 0:50:26]}  f4 {[%clk 0:09:37]} 35. Qxa7 {[%clk 0:51:02]}  fxe3 {[%clk 0:09:37]} 36. Qxe3 {[%clk 0:51:02]}  Qxh4 {[%clk 0:07:07]} 37. a4 {[%clk 0:51:10]}  Qf6 {[%clk 0:05:53]} 38. Bd1 {[%clk 0:51:10]}  Qe5 {[%clk 0:05:04]} 39. Qxe5+ {[%clk 1:39:04]}  Bxe5 {[%clk 0:05:29]} 40. a5 {[%clk 1:39:04]}  Kg7 {[%clk 0:05:29]} 41. a6 {[%clk 1:37:58]}  Bd4 {[%clk 0:55:12]} 42. Kg2 {[%clk 1:37:58]}  Kf6 {[%clk 0:55:30]} 43. f4 {[%clk 1:38:22]}  Bb6 {[%clk 0:54:46]} 44. Kf3 {[%clk 1:38:34]}  h6 {[%clk 0:54:46]} 45. Ke4 {[%clk 1:38:58]}  Ba7 {[%clk 0:51:08]} 46. Bg4 {[%clk 1:38:58]}  Bg1 {[%clk 0:50:10]} 47. Kd5 {[%clk 1:39:13]}  Bb6 {[%clk 0:50:10]} 48. Kc6 {[%clk 1:39:31]}  Be3 {[%clk 0:50:13]} 49. Kb7 {[%clk 1:38:33]}  Bb6 {[%clk 0:49:51]} 50. Bh3 {[%clk 1:37:02]}  Be3 {[%clk 0:50:09]} 51. Kc6 {[%clk 1:37:31]}  Bb6 {[%clk 0:51:16]} 52. Kd5 {[%clk 1:37:31]}  Ba7 {[%clk 0:51:16]} 53. Ke4 {[%clk 1:37:31]}  Bb6 {[%clk 0:51:16]} 54. Bf1 {[%clk 1:37:49]}  Ke6 {[%clk 0:51:16]} 55. Bc4+ {[%clk 1:38:04]}  Kf6 {[%clk 0:50:55]} 56. Bd3 {[%clk 1:38:04]}  Ke6 {[%clk 0:51:17]} 1/2-1/2
+
+
+[Event "World Chess Championship 2018"]
+[Site "https://www.chess.com"]
+[Date "2018.11.22"]
+[Round "10"]
+[White "Caruana, Fabiano"]
+[Black "Carlsen, Magnus"]
+[Result "1/2-1/2"]
+[WhiteFideId "2020009"]
+[BlackFideId "1503014"]
+[WhiteElo "2823"]
+[BlackElo "2847"]
+[WhiteTeam "USA"]
+[BlackTeam "NOR"]
+[WhiteClock "0:20:03"]
+[BlackClock "0:13:47"]
+[Variant "Standard"]
+
+1. e4 {[%clk 1:40:30]}  c5 {[%clk 1:40:45]} 2. Nf3 {[%clk 1:40:54]}  Nc6 {[%clk 1:41:10]} 3. d4 {[%clk 1:41:39]}  cxd4 {[%clk 1:41:34]} 4. Nxd4 {[%clk 1:42:30]}  Nf6 {[%clk 1:42:18]} 5. Nc3 {[%clk 1:42:30]}  e5 {[%clk 1:42:18]} 6. Ndb5 {[%clk 1:42:52]}  d6 {[%clk 1:42:43]} 7. Nd5 {[%clk 1:43:35]}  Nxd5 {[%clk 1:43:05]} 8. exd5 {[%clk 1:43:35]}  Nb8 {[%clk 1:43:28]} 9. a4 {[%clk 1:43:40]}  Be7 {[%clk 1:43:51]} 10. Be2 {[%clk 1:43:54]}  O-O {[%clk 1:43:51]} 11. O-O {[%clk 1:44:17]}  Nd7 {[%clk 1:44:34]} 12. b4 {[%clk 1:44:33]}  a6 {[%clk 1:33:19]} 13. Na3 {[%clk 1:43:48]}  a5 {[%clk 1:28:41]} 14. bxa5 {[%clk 1:44:04]}  Rxa5 {[%clk 1:26:58]} 15. Nc4 {[%clk 1:44:14]}  Ra8 {[%clk 1:23:35]} 16. Be3 {[%clk 1:40:57]}  f5 {[%clk 1:23:35]} 17. a5 {[%clk 1:40:15]}  f4 {[%clk 1:18:30]} 18. Bb6 {[%clk 1:32:44]}  Qe8 {[%clk 1:14:39]} 19. Ra3 {[%clk 1:15:55]}  Qg6 {[%clk 1:02:59]} 20. Bc7 {[%clk 1:01:34]}  e4 {[%clk 0:46:36]} 21. Kh1 {[%clk 1:00:30]}  b5 {[%clk 0:32:04]} 22. Nb6 {[%clk 0:46:47]}  Nxb6 {[%clk 0:31:26]} 23. Bxb6 {[%clk 0:47:12]}  Qg5 {[%clk 0:31:26]} 24. g3 {[%clk 0:29:19]}  b4 {[%clk 0:17:29]} 25. Rb3 {[%clk 0:19:23]}  Bh3 {[%clk 0:17:29]} 26. Rg1 {[%clk 0:18:21]}  f3 {[%clk 0:15:17]} 27. Bf1 {[%clk 0:13:09]}  Bxf1 {[%clk 0:14:20]} 28. Qxf1 {[%clk 0:13:14]}  Qxd5 {[%clk 0:13:59]} 29. Rxb4 {[%clk 0:13:33]}  Qe6 {[%clk 0:12:46]} 30. Rb5 {[%clk 0:10:49]}  Bd8 {[%clk 0:12:46]} 31. Qe1 {[%clk 0:09:05]}  Bxb6 {[%clk 0:05:29]} 32. axb6 {[%clk 0:09:29]}  Rab8 {[%clk 0:05:51]} 33. Qe3 {[%clk 0:08:13]}  Qc4 {[%clk 0:03:06]} 34. Rb2 {[%clk 0:07:29]}  Rb7 {[%clk 0:02:54]} 35. Rd1 {[%clk 0:06:37]}  Qe2 {[%clk 0:02:54]} 36. Re1 {[%clk 0:03:19]}  Qxe3 {[%clk 0:02:23]} 37. Rxe3 {[%clk 0:03:45]}  d5 {[%clk 0:02:23]} 38. h4 {[%clk 0:03:45]}  Rc8 {[%clk 0:01:25]} 39. Ra3 {[%clk 0:01:27]}  Kf7 {[%clk 0:01:45]} 40. Kh2 {[%clk 0:50:38]}  Ke6 {[%clk 0:01:45]} 41. g4 {[%clk 0:43:31]}  Rc6 {[%clk 0:51:30]} 42. Ra6 {[%clk 0:40:01]}  Ke5 {[%clk 0:44:48]} 43. Kg3 {[%clk 0:40:00]}  h6 {[%clk 0:44:48]} 44. h5 {[%clk 0:33:56]}  Kd4 {[%clk 0:26:42]} 45. Rb5 {[%clk 0:24:23]}  Rd6 {[%clk 0:12:06]} 46. Ra4+ {[%clk 0:22:27]}  Ke5 {[%clk 0:12:06]} 47. Rab4 {[%clk 0:22:03]}  Ke6 {[%clk 0:11:52]} 48. c4 {[%clk 0:21:16]}  dxc4 {[%clk 0:12:36]} 49. Rxc4 {[%clk 0:21:41]}  Rdxb6 {[%clk 0:12:36]} 50. Rxe4+ {[%clk 0:20:59]}  Kf7 {[%clk 0:12:58]} 51. Rf5+ {[%clk 0:20:36]}  Rf6 {[%clk 0:13:15]} 52. Rxf6+ {[%clk 0:20:37]}  Kxf6 {[%clk 0:13:38]} 53. Kxf3 {[%clk 0:21:00]}  Kf7 {[%clk 0:13:47]} 54. Kg3 {[%clk 0:20:03]} 1/2-1/2
+
+
+[Event "World Chess Championship 2018"]
+[Site "https://www.chess.com"]
+[Date "2018.11.24"]
+[Round "11"]
+[White "Carlsen, Magnus"]
+[Black "Caruana, Fabiano"]
+[Result "1/2-1/2"]
+[WhiteFideId "1503014"]
+[BlackFideId "2020009"]
+[WhiteElo "2847"]
+[BlackElo "2823"]
+[WhiteTeam "NOR"]
+[BlackTeam "USA"]
+[WhiteClock "1:36:39"]
+[BlackClock "1:49:28"]
+[Variant "Standard"]
+
+1. e4 {[%clk 1:40:44]}  e5 {[%clk 1:40:54]} 2. Nf3 {[%clk 1:41:08]}  Nf6 {[%clk 1:41:43]} 3. Nxe5 {[%clk 1:41:35]}  d6 {[%clk 1:41:43]} 4. Nf3 {[%clk 1:41:58]}  Nxe4 {[%clk 1:42:07]} 5. Nc3 {[%clk 1:42:19]}  Nxc3 {[%clk 1:42:30]} 6. dxc3 {[%clk 1:42:39]}  Be7 {[%clk 1:42:45]} 7. Be3 {[%clk 1:43:01]}  O-O {[%clk 1:43:00]} 8. Qd2 {[%clk 1:43:26]}  Nd7 {[%clk 1:43:22]} 9. O-O-O {[%clk 1:43:50]}  Nf6 {[%clk 1:43:39]} 10. Bd3 {[%clk 1:44:14]}  c5 {[%clk 1:43:39]} 11. Rhe1 {[%clk 1:34:15]}  Be6 {[%clk 1:43:46]} 12. Kb1 {[%clk 1:22:20]}  Qa5 {[%clk 1:44:05]} 13. c4 {[%clk 1:19:53]}  Qxd2 {[%clk 1:44:25]} 14. Bxd2 {[%clk 1:19:53]}  h6 {[%clk 1:38:12]} 15. Nh4 {[%clk 1:07:50]}  Rfe8 {[%clk 1:24:03]} 16. Ng6 {[%clk 1:07:42]}  Ng4 {[%clk 1:20:41]} 17. Nxe7+ {[%clk 1:08:04]}  Rxe7 {[%clk 1:20:41]} 18. Re2 {[%clk 1:07:45]}  Ne5 {[%clk 1:20:41]} 19. Bf4 {[%clk 1:05:44]}  Nxd3 {[%clk 1:20:49]} 20. Rxd3 {[%clk 1:06:06]}  Rd7 {[%clk 1:20:49]} 21. Rxd6 {[%clk 1:01:02]}  Rxd6 {[%clk 1:21:33]} 22. Bxd6 {[%clk 1:01:29]}  Rd8 {[%clk 1:21:33]} 23. Rd2 {[%clk 1:01:46]}  Bxc4 {[%clk 1:21:56]} 24. Kc1 {[%clk 1:02:04]}  b6 {[%clk 1:21:44]} 25. Bf4 {[%clk 1:02:21]}  Rxd2 {[%clk 1:17:58]} 26. Kxd2 {[%clk 1:02:49]}  a6 {[%clk 1:18:08]} 27. a3 {[%clk 0:58:24]}  Kf8 {[%clk 1:04:42]} 28. Bc7 {[%clk 0:58:46]}  b5 {[%clk 1:05:01]} 29. Bd6+ {[%clk 0:59:11]}  Ke8 {[%clk 1:05:28]} 30. Bxc5 {[%clk 0:59:11]}  h5 {[%clk 1:05:44]} 31. Ke3 {[%clk 0:57:52]}  Kd7 {[%clk 1:05:03]} 32. Kd4 {[%clk 0:57:52]}  g6 {[%clk 1:05:03]} 33. g3 {[%clk 0:51:16]}  Be2 {[%clk 1:04:25]} 34. Bf8 {[%clk 0:49:14]}  Kc6 {[%clk 1:03:40]} 35. b3 {[%clk 0:46:29]}  Bd1 {[%clk 1:03:57]} 36. Kd3 {[%clk 0:46:29]}  Bg4 {[%clk 1:00:51]} 37. c4 {[%clk 0:46:39]}  Be6 {[%clk 1:01:08]} 38. Kd4 {[%clk 0:45:14]}  bxc4 {[%clk 1:00:33]} 39. bxc4 {[%clk 0:45:42]}  Bg4 {[%clk 1:00:33]} 40. c5 {[%clk 1:35:39]}  Be6 {[%clk 1:50:54]} 41. Bh6 {[%clk 1:35:53]}  Bd5 {[%clk 1:50:03]} 42. Be3 {[%clk 1:36:15]}  Be6 {[%clk 1:50:15]} 43. Ke5 {[%clk 1:36:02]}  Bd5 {[%clk 1:50:23]} 44. Kf4 {[%clk 1:35:49]}  Be6 {[%clk 1:50:23]} 45. Kg5 {[%clk 1:35:54]}  Bd5 {[%clk 1:50:13]} 46. g4 {[%clk 1:34:39]}  hxg4 {[%clk 1:50:20]} 47. Kxg4 {[%clk 1:35:07]}  Ba2 {[%clk 1:47:36]} 48. Kg5 {[%clk 1:35:23]}  Bb3 {[%clk 1:47:37]} 49. Kf6 {[%clk 1:35:27]}  Ba2 {[%clk 1:47:34]} 50. h4 {[%clk 1:35:36]}  Bb3 {[%clk 1:47:42]} 51. f4 {[%clk 1:35:49]}  Ba2 {[%clk 1:47:59]} 52. Ke7 {[%clk 1:35:57]}  Bb3 {[%clk 1:48:18]} 53. Kf6 {[%clk 1:35:54]}  Ba2 {[%clk 1:49:06]} 54. f5 {[%clk 1:36:19]}  Bb1 {[%clk 1:49:06]} 55. Bf2 {[%clk 1:36:39]}  Bc2 {[%clk 1:49:28]} 1/2-1/2
+
+
+[Event "World Chess Championship 2018"]
+[Site "https://www.chess.com"]
+[Date "2018.11.26"]
+[Round "12"]
+[White "Caruana, Fabiano"]
+[Black "Carlsen, Magnus"]
+[Result "1/2-1/2"]
+[WhiteFideId "2020009"]
+[BlackFideId "1503014"]
+[WhiteElo "2823"]
+[BlackElo "2847"]
+[WhiteTeam "USA"]
+[BlackTeam "NOR"]
+[WhiteClock "0:16:06"]
+[BlackClock "0:43:25"]
+[Variant "Standard"]
+
+1. e4 {[%clk 1:41:35]}  c5 {[%clk 1:41:43]} 2. Nf3 {[%clk 1:41:35]}  Nc6 {[%clk 1:41:43]} 3. d4 {[%clk 1:41:35]}  cxd4 {[%clk 1:41:43]} 4. Nxd4 {[%clk 1:42:26]}  Nf6 {[%clk 1:42:06]} 5. Nc3 {[%clk 1:42:26]}  e5 {[%clk 1:42:27]} 6. Ndb5 {[%clk 1:42:45]}  d6 {[%clk 1:42:51]} 7. Nd5 {[%clk 1:43:02]}  Nxd5 {[%clk 1:43:36]} 8. exd5 {[%clk 1:43:28]}  Ne7 {[%clk 1:43:36]} 9. c4 {[%clk 1:43:02]}  Ng6 {[%clk 1:43:59]} 10. Qa4 {[%clk 1:41:56]}  Bd7 {[%clk 1:44:44]} 11. Qb4 {[%clk 1:42:17]}  Bf5 {[%clk 1:44:44]} 12. h4 {[%clk 1:38:51]}  h5 {[%clk 1:44:44]} 13. Qa4 {[%clk 1:29:54]}  Bd7 {[%clk 1:45:08]} 14. Qb4 {[%clk 1:30:20]}  Bf5 {[%clk 1:45:08]} 15. Be3 {[%clk 1:22:48]}  a6 {[%clk 1:42:11]} 16. Nc3 {[%clk 1:22:15]}  Qc7 {[%clk 1:35:57]} 17. g3 {[%clk 0:58:05]}  Be7 {[%clk 1:35:41]} 18. f3 {[%clk 0:53:43]}  Nf8 {[%clk 1:34:59]} 19. Ne4 {[%clk 0:44:51]}  Nd7 {[%clk 1:32:42]} 20. Bd3 {[%clk 0:45:14]}  O-O {[%clk 1:21:00]} 21. Rh2 {[%clk 0:44:04]}  Rac8 {[%clk 1:11:14]} 22. O-O-O {[%clk 0:36:55]}  Bg6 {[%clk 1:06:16]} 23. Rc2 {[%clk 0:31:57]}  f5 {[%clk 1:06:16]} 24. Nf2 {[%clk 0:31:28]}  Nc5 {[%clk 1:04:00]} 25. f4 {[%clk 0:30:15]}  a5 {[%clk 1:02:08]} 26. Qd2 {[%clk 0:27:16]}  e4 {[%clk 0:58:39]} 27. Be2 {[%clk 0:27:20]}  Be8 {[%clk 0:56:27]} 28. Kb1 {[%clk 0:25:45]}  Bf6 {[%clk 0:55:28]} 29. Re1 {[%clk 0:25:45]}  a4 {[%clk 0:50:06]} 30. Qb4 {[%clk 0:15:42]}  g6 {[%clk 0:50:06]} 31. Rd1 {[%clk 0:16:06]}  Ra8 {[%clk 0:43:25]} 1/2-1/2
+
+
+[Event "World Chess Championship 2018"]
+[Site "https://www.chess.com"]
+[Date "2018.11.28"]
+[Round "13"]
+[White "Carlsen, Magnus"]
+[Black "Caruana, Fabiano"]
+[Result "1-0"]
+[WhiteFideId "1503014"]
+[BlackFideId "2020009"]
+[WhiteElo "2847"]
+[BlackElo "2823"]
+[WhiteClock "0:01:06"]
+[BlackClock "0:00:36"]
+[Variant "Standard"]
+
+1. c4 {[%clk 0:25:10]}  e5 {[%clk 0:25:31]} 2. Nc3 {[%clk 0:25:35]}  Nf6 {[%clk 0:25:31]} 3. g3 {[%clk 0:25:35]}  Bb4 {[%clk 0:25:31]} 4. e4 {[%clk 0:25:43]}  O-O {[%clk 0:25:28]} 5. Nge2 {[%clk 0:25:50]}  c6 {[%clk 0:24:36]} 6. Bg2 {[%clk 0:25:50]}  a6 {[%clk 0:21:18]} 7. O-O {[%clk 0:25:17]}  b5 {[%clk 0:21:23]} 8. d4 {[%clk 0:25:17]}  d6 {[%clk 0:21:00]} 9. a3 {[%clk 0:21:05]}  Bxc3 {[%clk 0:20:56]} 10. Nxc3 {[%clk 0:21:11]}  bxc4 {[%clk 0:20:59]} 11. dxe5 {[%clk 0:20:46]}  dxe5 {[%clk 0:21:07]} 12. Na4 {[%clk 0:20:28]}  Be6 {[%clk 0:18:59]} 13. Qxd8 {[%clk 0:18:51]}  Rxd8 {[%clk 0:18:59]} 14. Be3 {[%clk 0:17:53]}  Nbd7 {[%clk 0:18:59]} 15. f3 {[%clk 0:17:11]}  Rab8 {[%clk 0:18:56]} 16. Rac1 {[%clk 0:17:11]}  Rb3 {[%clk 0:18:45]} 17. Rfe1 {[%clk 0:16:15]}  Ne8 {[%clk 0:18:45]} 18. Bf1 {[%clk 0:15:07]}  Nd6 {[%clk 0:15:09]} 19. Rcd1 {[%clk 0:14:49]}  Nb5 {[%clk 0:09:44]} 20. Nc5 {[%clk 0:14:32]}  Rxb2 {[%clk 0:09:52]} 21. Nxe6 {[%clk 0:13:30]}  fxe6 {[%clk 0:10:00]} 22. Bxc4 {[%clk 0:13:17]}  Nd4 {[%clk 0:10:00]} 23. Bxd4 {[%clk 0:13:23]}  exd4 {[%clk 0:08:49]} 24. Bxe6+ {[%clk 0:04:10]}  Kf8 {[%clk 0:08:49]} 25. Rxd4 {[%clk 0:04:18]}  Ke7 {[%clk 0:08:31]} 26. Rxd7+ {[%clk 0:04:33]}  Rxd7 {[%clk 0:08:40]} 27. Bxd7 {[%clk 0:04:33]}  Kxd7 {[%clk 0:08:49]} 28. Rd1+ {[%clk 0:03:14]}  Ke6 {[%clk 0:07:54]} 29. f4 {[%clk 0:03:00]}  c5 {[%clk 0:03:51]} 30. Rd5 {[%clk 0:02:48]}  Rc2 {[%clk 0:03:52]} 31. h4 {[%clk 0:01:41]}  c4 {[%clk 0:03:03]} 32. f5+ {[%clk 0:01:39]}  Kf6 {[%clk 0:02:27]} 33. Rc5 {[%clk 0:01:45]}  h5 {[%clk 0:02:19]} 34. Kf1 {[%clk 0:01:18]}  Rc3 {[%clk 0:01:28]} 35. Kg2 {[%clk 0:01:23]}  Rxa3 {[%clk 0:00:56]} 36. Rxc4 {[%clk 0:01:27]}  Ke5 {[%clk 0:01:05]} 37. Rc7 {[%clk 0:01:17]}  Kxe4 {[%clk 0:01:12]} 38. Re7+ {[%clk 0:01:13]}  Kxf5 {[%clk 0:00:35]} 39. Rxg7 {[%clk 0:01:22]}  Kf6 {[%clk 0:00:20]} 40. Rg5 {[%clk 0:01:28]}  a5 {[%clk 0:00:25]} 41. Rxh5 {[%clk 0:01:31]}  a4 {[%clk 0:00:20]} 42. Ra5 {[%clk 0:01:39]}  Ra1 {[%clk 0:00:21]} 43. Kf3 {[%clk 0:00:31]}  a3 {[%clk 0:00:29]} 44. Ra6+ {[%clk 0:00:33]}  Kg7 {[%clk 0:00:35]} 45. Kg2 {[%clk 0:00:32]}  Ra2+ {[%clk 0:00:37]} 46. Kh3 {[%clk 0:00:38]}  Ra1 {[%clk 0:00:46]} 47. h5 {[%clk 0:00:28]}  Kh7 {[%clk 0:00:28]} 48. g4 {[%clk 0:00:25]}  Kg7 {[%clk 0:00:17]} 49. Kh4 {[%clk 0:00:23]}  a2 {[%clk 0:00:25]} 50. Kg5 {[%clk 0:00:31]}  Kf7 {[%clk 0:00:25]} 51. h6 {[%clk 0:00:35]}  Rb1 {[%clk 0:00:13]} 52. Ra7+ {[%clk 0:00:41]}  Kg8 {[%clk 0:00:27]} 53. Rxa2 {[%clk 0:00:58]}  Rb5+ {[%clk 0:00:27]} 54. Kg6 {[%clk 0:00:58]}  Rb6+ {[%clk 0:00:36]} 55. Kh5 {[%clk 0:01:06]} 1-0
+
+
+[Event "World Chess Championship 2018"]
+[Site "https://www.chess.com"]
+[Date "2018.11.28"]
+[Round "14"]
+[White "Caruana, Fabiano"]
+[Black "Carlsen, Magnus"]
+[Result "0-1"]
+[WhiteFideId "2020009"]
+[BlackFideId "1503014"]
+[WhiteElo "2823"]
+[BlackElo "2847"]
+[WhiteClock "0:05:30"]
+[BlackClock "0:12:45"]
+[Variant "Standard"]
+
+1. e4 {[%clk 0:25:59]}  c5 {[%clk 0:25:58]} 2. Nf3 {[%clk 0:25:59]}  Nc6 {[%clk 0:25:58]} 3. d4 {[%clk 0:25:59]}  cxd4 {[%clk 0:25:58]} 4. Nxd4 {[%clk 0:25:59]}  Nf6 {[%clk 0:25:58]} 5. Nc3 {[%clk 0:25:59]}  e5 {[%clk 0:25:58]} 6. Ndb5 {[%clk 0:25:59]}  d6 {[%clk 0:25:58]} 7. Nd5 {[%clk 0:25:59]}  Nxd5 {[%clk 0:25:58]} 8. exd5 {[%clk 0:26:15]}  Ne7 {[%clk 0:26:09]} 9. c4 {[%clk 0:26:22]}  Ng6 {[%clk 0:26:09]} 10. Qa4 {[%clk 0:26:36]}  Bd7 {[%clk 0:26:25]} 11. Qb4 {[%clk 0:26:36]}  Qb8 {[%clk 0:26:32]} 12. h4 {[%clk 0:26:43]}  h5 {[%clk 0:26:38]} 13. Be3 {[%clk 0:26:43]}  a6 {[%clk 0:26:42]} 14. Nc3 {[%clk 0:26:51]}  a5 {[%clk 0:26:49]} 15. Qb3 {[%clk 0:26:54]}  a4 {[%clk 0:26:55]} 16. Qd1 {[%clk 0:26:44]}  Be7 {[%clk 0:26:55]} 17. g3 {[%clk 0:26:45]}  Qc8 {[%clk 0:26:52]} 18. Be2 {[%clk 0:24:45]}  Bg4 {[%clk 0:21:02]} 19. Rc1 {[%clk 0:23:18]}  Bxe2 {[%clk 0:20:32]} 20. Qxe2 {[%clk 0:23:26]}  Qf5 {[%clk 0:20:39]} 21. c5 {[%clk 0:20:59]}  O-O {[%clk 0:20:39]} 22. c6 {[%clk 0:20:59]}  bxc6 {[%clk 0:16:20]} 23. dxc6 {[%clk 0:14:49]}  Rfc8 {[%clk 0:16:23]} 24. Qc4 {[%clk 0:14:10]}  Bd8 {[%clk 0:15:05]} 25. Nd5 {[%clk 0:14:10]}  e4 {[%clk 0:15:05]} 26. c7 {[%clk 0:09:21]}  Bxc7 {[%clk 0:13:15]} 27. Nxc7 {[%clk 0:09:30]}  Ne5 {[%clk 0:13:14]} 28. Nd5 {[%clk 0:05:30]}  Kh7 {[%clk 0:12:45]} 0-1
+
+
+[Event "World Chess Championship 2018"]
+[Site "https://www.chess.com"]
+[Date "2018.11.28"]
+[Round "15"]
+[White "Carlsen, Magnus"]
+[Black "Caruana, Fabiano"]
+[Result "1-0"]
+[WhiteFideId "1503014"]
+[BlackFideId "2020009"]
+[WhiteElo "2847"]
+[BlackElo "2823"]
+[WhiteClock "0:04:37"]
+[BlackClock "0:01:40"]
+[Variant "Standard"]
+
+1. e4 {[%clk 0:25:19]}  c5 {[%clk 0:25:18]} 2. Nf3 {[%clk 0:25:14]}  e6 {[%clk 0:25:23]} 3. c4 {[%clk 0:25:13]}  Nc6 {[%clk 0:25:13]} 4. d4 {[%clk 0:25:21]}  cxd4 {[%clk 0:25:20]} 5. Nxd4 {[%clk 0:25:29]}  Bc5 {[%clk 0:24:26]} 6. Nc2 {[%clk 0:25:29]}  Nf6 {[%clk 0:21:35]} 7. Nc3 {[%clk 0:23:44]}  O-O {[%clk 0:21:35]} 8. Be3 {[%clk 0:23:43]}  b6 {[%clk 0:21:21]} 9. Be2 {[%clk 0:23:05]}  Bb7 {[%clk 0:21:29]} 10. O-O {[%clk 0:22:27]}  Qe7 {[%clk 0:21:38]} 11. Qd2 {[%clk 0:21:57]}  Rfd8 {[%clk 0:21:25]} 12. Rfd1 {[%clk 0:20:53]}  Ne5 {[%clk 0:20:44]} 13. Bxc5 {[%clk 0:19:32]}  bxc5 {[%clk 0:20:44]} 14. f4 {[%clk 0:19:32]}  Ng6 {[%clk 0:20:50]} 15. Qe3 {[%clk 0:17:41]}  d6 {[%clk 0:20:57]} 16. Rd2 {[%clk 0:17:39]}  a6 {[%clk 0:20:07]} 17. Rad1 {[%clk 0:17:37]}  Qc7 {[%clk 0:20:04]} 18. b3 {[%clk 0:16:39]}  h6 {[%clk 0:20:01]} 19. g3 {[%clk 0:15:28]}  Rd7 {[%clk 0:19:54]} 20. Bf3 {[%clk 0:15:35]}  Re8 {[%clk 0:19:45]} 21. Qf2 {[%clk 0:15:35]}  Ne7 {[%clk 0:18:36]} 22. h3 {[%clk 0:15:35]}  Red8 {[%clk 0:18:37]} 23. Bg2 {[%clk 0:13:47]}  Nc6 {[%clk 0:17:43]} 24. g4 {[%clk 0:13:47]}  Qa5 {[%clk 0:17:52]} 25. Na4 {[%clk 0:11:34]}  Qc7 {[%clk 0:13:33]} 26. e5 {[%clk 0:11:07]}  dxe5 {[%clk 0:13:38]} 27. Nxc5 {[%clk 0:11:13]}  Rxd2 {[%clk 0:13:23]} 28. Rxd2 {[%clk 0:11:13]}  Rxd2 {[%clk 0:13:26]} 29. Qxd2 {[%clk 0:11:30]}  Ba8 {[%clk 0:13:21]} 30. fxe5 {[%clk 0:10:22]}  Qxe5 {[%clk 0:10:23]} 31. Nd7 {[%clk 0:10:22]}  Qb2 {[%clk 0:10:24]} 32. Qd6 {[%clk 0:06:23]}  Nxd7 {[%clk 0:10:24]} 33. Qxd7 {[%clk 0:06:31]}  Qxc2 {[%clk 0:08:16]} 34. Qe8+ {[%clk 0:06:40]}  Kh7 {[%clk 0:08:25]} 35. Qxa8 {[%clk 0:06:40]}  Qd1+ {[%clk 0:08:08]} 36. Kh2 {[%clk 0:06:41]}  Qd6+ {[%clk 0:08:04]} 37. Kh1 {[%clk 0:06:49]}  Nd4 {[%clk 0:08:00]} 38. Qe4+ {[%clk 0:06:42]}  f5 {[%clk 0:07:45]} 39. gxf5 {[%clk 0:06:34]}  exf5 {[%clk 0:07:45]} 40. Qe3 {[%clk 0:06:27]}  Ne6 {[%clk 0:05:48]} 41. b4 {[%clk 0:06:20]}  Ng5 {[%clk 0:05:01]} 42. c5 {[%clk 0:05:54]}  Qf6 {[%clk 0:05:10]} 43. c6 {[%clk 0:05:38]}  Ne6 {[%clk 0:05:18]} 44. a4 {[%clk 0:05:33]}  Nc7 {[%clk 0:04:53]} 45. Qf4 {[%clk 0:05:33]}  Ne6 {[%clk 0:04:58]} 46. Qd6 {[%clk 0:05:02]}  Qa1+ {[%clk 0:04:58]} 47. Kh2 {[%clk 0:05:10]}  Nd4 {[%clk 0:04:07]} 48. c7 {[%clk 0:05:00]}  Qc3 {[%clk 0:03:27]} 49. Qc5 {[%clk 0:04:49]}  Qe3 {[%clk 0:03:27]} 50. c8=Q {[%clk 0:04:40]}  f4 {[%clk 0:01:40]} 51. Qg4 {[%clk 0:04:37]} 1-0
+
